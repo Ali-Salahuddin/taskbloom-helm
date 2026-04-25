@@ -1,0 +1,13 @@
+backend:
+  name: backend
+  image: alisalahuddin/backend_taskbloom:latest
+  replicas: 1
+  port: 5000
+  nodePort: 30007
+frontend:
+  name: frontend
+  image: alisalahuddin/frontend_taskbloom:latest
+  replicas: 1
+  port: 80
+  nodePort: 30008
+  
